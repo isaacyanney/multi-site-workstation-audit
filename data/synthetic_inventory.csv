@@ -1,0 +1,6 @@
+asset_id,site,assigned_to,hostname,os,last_seen,status
+PC-001,Main Library,Alex Example,LIB-001,Windows 11,2026-10-25,assigned
+PC-002,Annex,,ANN-002,Windows 11,2026-10-24,spare
+PC-003,Main Library,Sam Example,LIB-003,Windows 10,2026-08-01,assigned
+PC-004,Annex,,ANN-004,Windows 11,2026-10-20,assigned
+PC-003,Main Library,,LIB-005,Windows 11,2026-10-19,repair
